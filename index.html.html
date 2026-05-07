@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Phantom Illegal Factions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>Phantom Illegal Factions</h1>
+    <p>NYC Roleplay Server Faction Hub</p>
+  </header>
+
+  <nav>
+    <button onclick="showPage('home')">Home</button>
+    <button onclick="showPage('gangs')">Gangs</button>
+    <button onclick="showPage('rules')">Rules</button>
+  </nav>
+
+  <main>
+
+    <section id="home" class="page">
+      <h2>Welcome</h2>
+      <p>This is the faction hub for TFB.</p>
+    </section>
+
+    <section id="gangs" class="page hidden">
+      <h2>Active Factions</h2>
+      <ul>
+        <li>GrizzlyGang 🐻</li>
+        <li>Webster Block</li>
+        <li>ATM / TMZ</li>
+      </ul>
+    </section>
+
+    <section id="rules" class="page hidden">
+      <h2>Server Rules</h2>
+      <p>No RDM, No FailRP, Respect staff.</p>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
